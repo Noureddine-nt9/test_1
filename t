@@ -13,7 +13,7 @@ bax t2ekd modification
 >git commit -m "message"
 mn moraha
 (for first time 
->git push -u origin master)
->git push
+>git push -u origin master
+>git push -u origin main)
 bax tlo7 mise a jour
->git push -u origin main
+>git push
