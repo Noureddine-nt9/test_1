@@ -9,5 +9,11 @@ bax trbto b xi repo f github
 >git remote add origin <remote-url>
 bax tdir files bin t posti w local
 >git add *
+bax t2ekd modification
+>git commit -m "message"
+mn moraha
+(for first time 
+>git push -u origin master)
+>git push
 bax tlo7 mise a jour
 >git push -u origin main
