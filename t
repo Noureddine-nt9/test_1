@@ -8,7 +8,7 @@ bax create new repo local
 bax trbto b xi repo f github
 >git remote add origin <remote-url>
 bax tdir files bin t posti w local
->git add *
+>git add *(* all)
 bax t2ekd modification
 >git commit -m "message"
 mn moraha
@@ -17,3 +17,9 @@ mn moraha
 >git push -u origin main)
 bax tlo7 mise a jour
 >git push
+
+
+bax txof les commit
+>git log
+bax t annuler last commit
+>git reset
